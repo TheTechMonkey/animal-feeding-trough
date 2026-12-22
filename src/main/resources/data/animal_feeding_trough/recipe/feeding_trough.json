@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#animal_feeding_trough:wooden_feeding_troughs"
+  ],
+  "result": {
+    "id": "animal_feeding_trough:feeding_trough"
+  }
+}

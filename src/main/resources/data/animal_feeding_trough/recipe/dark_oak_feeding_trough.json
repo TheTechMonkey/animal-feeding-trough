@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "feeding_trough",
+  "key": {
+    "#": "minecraft:dark_oak_slab"
+  },
+  "pattern": [
+    "# #",
+    "###"
+  ],
+  "result": {
+    "id": "animal_feeding_trough:dark_oak_feeding_trough"
+  }
+}

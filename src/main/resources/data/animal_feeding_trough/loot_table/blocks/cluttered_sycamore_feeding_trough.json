@@ -1,0 +1,25 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "cluttered"
+      ]
+    }
+  ],
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "animal_feeding_trough:cluttered_sycamore_feeding_trough",
+          "modifier": {
+            "type": "minecraft:explosion_decay"
+          }
+        }
+      ]
+    }
+  ]
+}

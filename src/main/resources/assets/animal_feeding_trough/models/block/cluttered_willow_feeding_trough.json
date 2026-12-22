@@ -1,0 +1,7 @@
+{
+  "parent": "animal_feeding_trough:block/template_feeding_trough",
+  "textures": {
+    "planks": "cluttered:block/willow_planks",
+    "trim": "cluttered:block/stripped_willow_log"
+  }
+}

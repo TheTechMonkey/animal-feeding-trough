@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "feeding_trough",
+  "key": {
+    "#": "minecraft:acacia_slab"
+  },
+  "pattern": [
+    "# #",
+    "###"
+  ],
+  "result": {
+    "id": "animal_feeding_trough:acacia_feeding_trough"
+  }
+}

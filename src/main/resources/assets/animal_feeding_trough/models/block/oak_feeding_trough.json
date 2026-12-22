@@ -1,0 +1,7 @@
+{
+  "parent": "animal_feeding_trough:block/template_feeding_trough",
+  "textures": {
+    "planks": "minecraft:block/oak_planks",
+    "trim": "minecraft:block/stripped_oak_log"
+  }
+}

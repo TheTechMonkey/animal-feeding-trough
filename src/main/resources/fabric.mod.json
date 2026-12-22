@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "animal_feeding_trough",
+  "version": "${version}",
+  "name": "Animal Feeding Trough",
+  "description": "Animals walk to a feeding trough, eat and breed. Unofficial 26.4 port of Slexom's mod, with a trough for every vanilla and Cluttered wood.",
+  "authors": ["Slexom", "TechMonkey (26.4 port)"],
+  "contributors": ["pnku (More Feeding Trough Variants)"],
+  "contact": { "sources": "https://github.com/TheTechMonkey/animal-feeding-trough" },
+  "license": ["CC0-1.0", "MIT"],
+  "icon": "assets/animal_feeding_trough/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["slexom.animal_feeding_trough.platform.fabric.AnimalFeedingTroughModFabric"],
+    "client": ["slexom.animal_feeding_trough.platform.fabric.AnimalFeedingTroughClientModFabric"]
+  },
+  "mixins": ["mixins.animal_feeding_trough.json"],
+  "accessWidener": "animal_feeding_trough.accesswidener",
+  "depends": { "fabricloader": ">=0.20.0", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "animal_feeding_trough:block/template_feeding_trough",
+  "textures": {
+    "planks": "cluttered:block/flowering_crabapple_planks",
+    "trim": "cluttered:block/stripped_flowering_crabapple_log"
+  }
+}

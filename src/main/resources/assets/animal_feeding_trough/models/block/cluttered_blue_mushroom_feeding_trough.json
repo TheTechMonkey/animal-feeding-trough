@@ -1,0 +1,7 @@
+{
+  "parent": "animal_feeding_trough:block/template_feeding_trough",
+  "textures": {
+    "planks": "cluttered:block/blue_mushroom_planks",
+    "trim": "cluttered:block/blue_mushroom_planks"
+  }
+}
